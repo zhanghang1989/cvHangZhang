@@ -4,7 +4,7 @@ Created by [Hang Zhang](https://hangzhang.org/).
 ## Two-page industry resume
 
 - `cvHangZhang.tex` / `cvHangZhang.pdf`: OpenAI-oriented summary emphasizing multimodal foundation models, VLA, physical AI, and long-context architectures.
-- `my.bib` retains the full bibliography; the resume shows eight selected research contributions and links to Google Scholar.
+- `my.bib` retains the full bibliography; the resume shows ten selected research contributions and links to Google Scholar.
 
 Build the resume from the repository root with Tectonic (downloads standard LaTeX dependencies on first use):
 
